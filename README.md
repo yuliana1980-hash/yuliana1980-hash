@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hola Mucho Gusto 👋
+# YULIANA SALDARRIAGA 
+## Estudiantes De La IED Atahualpa
+### Me gusta leer y ver series 
+
+<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/1ccec7dc-e577-4079-8e69-84f92a33c66e" />
+
+
 
 <!--
 **yuliana1980-hash/yuliana1980-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
